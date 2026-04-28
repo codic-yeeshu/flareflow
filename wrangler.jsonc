@@ -13,6 +13,21 @@
 	"upload_source_maps": true,
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"r2_buckets": [
+		{
+			"bucket_name": "flareflow-sites",
+			"binding": "SITES_BUCKET",
+			"remote": true
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "flareflow-db",
+			"database_id": "d0967f4f-8b57-4c86-8de7-b3a253ab8fcc",
+			"remote": true
+		}
 	]
 	/**
 	 * Smart Placement
